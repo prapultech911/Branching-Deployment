@@ -4,7 +4,7 @@ const app = express();
 const PORT = 3000;
 
 // Branch name (will be different per branch)
-const BRANCH = "main"; // we will change this in staging branch later
+const BRANCH = "staging";
 
 app.get("/", (req, res) => {
   res.send(`Hello from ${BRANCH} branch`);
